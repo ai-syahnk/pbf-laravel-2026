@@ -1,6 +1,9 @@
 <?php
 
+use App\Http\Controllers\BelajarController;
+use App\Http\Controllers\BelajarController2;
 use App\Http\Controllers\BlogController;
+use App\Http\Controllers\BookingController;
 use App\Http\Controllers\MahasiswaController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\MhsController;
@@ -21,3 +24,12 @@ Route::get('/biodata', [MahasiswaController::class, 'biodata']);
 Route::get('/blog', [BlogController::class, 'index']);
 Route::get('/tentang', [BlogController::class, 'tentang']);
 Route::get('/kontak', [BlogController::class, 'kontak']);
+
+Route::get('formulir',[BelajarController::class,'index']);
+Route::get('formulir/hasil',[BelajarController::class,'hasil']);
+
+Route::get('formulirpendaftaran',[BelajarController2::class,'index']);
+Route::get('formulirpendaftaran/hasil',[BelajarController2::class,'hasil']);
+
+Route::get('/booking', [BookingController::class, 'booking']);
+Route::post('/hasil', [BookingController::class, 'hasil']);
