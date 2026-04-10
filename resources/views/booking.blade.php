@@ -11,8 +11,7 @@
         <table bgcolor="#5F9EA0" border="0" align="center" width="60%">
             <tr>
                 <td colspan="3" align="center">
-                    <h2>PEMBELIAN
-                        TIKET KONSER AMAL</h2>
+                    <h2>PEMBELIAN TIKET KONSER AMAL</h2>
                     <hr>
                 </td>
             </tr>

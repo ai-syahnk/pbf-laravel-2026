@@ -33,7 +33,6 @@ class BookingController extends Controller
         }
         $total = $harga * $jmltiket;
 
-        return view('hasil', compact('nama', 'studio',
-            'bt', 'kelas', 'harga', 'jmltiket', 'total'));
+        return view('hasil', compact('nama', 'studio', 'bt', 'kelas', 'harga', 'jmltiket', 'total'));
     }
 }
