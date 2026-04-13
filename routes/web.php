@@ -7,6 +7,7 @@ use App\Http\Controllers\BookingController;
 use App\Http\Controllers\MahasiswaController;
 use App\Http\Controllers\MhsController;
 use App\Http\Controllers\PesanTiketController;
+use App\Http\Controllers\UktController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -37,3 +38,6 @@ Route::post('/hasil', [BookingController::class, 'hasil']);
 
 Route::get('/formpesantiket', [PesanTiketController::class, 'form']);
 Route::post('/hasilpesantiket', [PesanTiketController::class, 'hasil']);
+
+Route::get('/formukt', [UktController::class, 'form']);
+Route::post('/hasilukt', [UktController::class, 'hasil']);
