@@ -18,12 +18,14 @@
             <tr>
                 <td width="35%">NIP</td>
                 <td width="5%">:</td>
-                <td><input type="text" name="nip" placeholder="Masukkan NIP" size="40" required autofocus></td>
+                <td><input type="text" name="nip" placeholder="Masukkan NIP" size="40" required autofocus>
+                </td>
             </tr>
             <tr>
                 <td>Nama Karyawan</td>
                 <td>:</td>
-                <td><input type="text" name="nama_karyawan" placeholder="Masukkan Nama Karyawan" size="40" required></td>
+                <td><input type="text" name="nama_karyawan" placeholder="Masukkan Nama Karyawan" size="40"
+                        required></td>
             </tr>
             <tr>
                 <td>Jabatan</td>
@@ -40,12 +42,14 @@
             <tr>
                 <td>Jumlah Jam Lembur</td>
                 <td>:</td>
-                <td><input type="number" name="jam_lembur" placeholder="0" min="0" size="20" value="0"></td>
+                <td><input type="number" name="jam_lembur" placeholder="0" min="0" size="20"
+                        value="0"></td>
             </tr>
             <tr>
                 <td>Jumlah Hari Absen</td>
                 <td>:</td>
-                <td><input type="number" name="hari_absen" placeholder="0" min="0" size="20" value="0"></td>
+                <td><input type="number" name="hari_absen" placeholder="0" min="0" size="20"
+                        value="0"></td>
             </tr>
             <tr>
                 <td colspan="3" align="center">
