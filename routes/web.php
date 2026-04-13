@@ -6,6 +6,7 @@ use App\Http\Controllers\BlogController;
 use App\Http\Controllers\BookingController;
 use App\Http\Controllers\MahasiswaController;
 use App\Http\Controllers\MhsController;
+use App\Http\Controllers\PaketInternetController;
 use App\Http\Controllers\PesanTiketController;
 use Illuminate\Support\Facades\Route;
 
@@ -37,3 +38,6 @@ Route::post('/hasil', [BookingController::class, 'hasil']);
 
 Route::get('/formpesantiket', [PesanTiketController::class, 'form']);
 Route::post('/hasilpesantiket', [PesanTiketController::class, 'hasil']);
+
+Route::get('/formpaketinternet', [PaketInternetController::class, 'form']);
+Route::post('/hasilpaketinternet', [PaketInternetController::class, 'hasil']);
