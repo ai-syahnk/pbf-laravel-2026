@@ -4,6 +4,7 @@ use App\Http\Controllers\BelajarController;
 use App\Http\Controllers\BelajarController2;
 use App\Http\Controllers\BlogController;
 use App\Http\Controllers\BookingController;
+use App\Http\Controllers\HotelController;
 use App\Http\Controllers\MahasiswaController;
 use App\Http\Controllers\MhsController;
 use App\Http\Controllers\PesanTiketController;
@@ -37,3 +38,6 @@ Route::post('/hasil', [BookingController::class, 'hasil']);
 
 Route::get('/formpesantiket', [PesanTiketController::class, 'form']);
 Route::post('/hasilpesantiket', [PesanTiketController::class, 'hasil']);
+
+Route::get('/formhotel', [HotelController::class, 'form']);
+Route::post('/hasilhotel', [HotelController::class, 'hasil']);
