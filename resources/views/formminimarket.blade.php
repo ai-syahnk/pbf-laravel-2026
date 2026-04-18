@@ -40,7 +40,8 @@
                     <td>:</td>
                     <td>
                         <select name="jenis_member" required>
-                            <option value="Silver" selected>Silver</option>
+                            <option value="" selected>-Pilih Member-</option>
+                            <option value="Silver">Silver</option>
                             <option value="Gold">Gold</option>
                             <option value="Platinum">Platinum</option>
                         </select>
